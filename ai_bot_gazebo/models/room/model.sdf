@@ -19,7 +19,7 @@
         <pose frame=''>0 0 0 0 -0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://room/meshes/room_col.stl</uri>
+            <uri>model://room/meshes/room_col_full.stl</uri>
             <scale>1.0 1.0 1.0</scale>
           </mesh>
         </geometry>
