@@ -80,7 +80,7 @@ def generate_launch_description():
         DeclareLaunchArgument(
             'world',
             default_value=[os.path.join(
-                pkg_ai_bot_gazebo, 'worlds', 'box_bot_box_restaurant_routes_gzweb.world'), ''],
+                pkg_ai_bot_gazebo, 'worlds', 'room.world'), ''],
             description='SDF world file'),
         DeclareLaunchArgument(
             'verbose', default_value='true',
