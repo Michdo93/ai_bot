@@ -52,7 +52,6 @@ install(
 )
 
 install(PROGRAMS
-  scripts/move_laser.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
