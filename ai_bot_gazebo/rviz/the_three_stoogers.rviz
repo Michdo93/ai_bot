@@ -8,10 +8,8 @@ Panels:
         - /Image1/Topic1
         - /PointCloud1/Topic1
         - /LaserScan1/Topic1
-        - /PointCloud21/Topic1
-        - /Image22
       Splitter Ratio: 0.5
-    Tree Height: 116
+    Tree Height: 367
   - Class: rviz_common/Selection
     Name: Selection
   - Class: rviz_common/Tool Properties
@@ -117,24 +115,11 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
-        box_bot_1_laser_scan_frame:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_1_laser_scan_model_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
         box_bot_1_left_wheel:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        box_bot_1_pointcloud_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
         box_bot_1_rgb_camera_link_frame:
           Alpha: 1
           Show Axes: false
@@ -159,7 +144,6 @@ Visualization Manager:
       Topic:
         Depth: 5
         Durability Policy: Volatile
-        Filter size: 10
         History Policy: Keep Last
         Reliability Policy: Best Effort
         Value: /box_bot_1/box_bot_1_camera/image_raw
@@ -250,332 +234,11 @@ Visualization Manager:
         Expand Link Details: false
         Expand Tree: false
         Link Tree Style: Links in Alphabetic Order
-        box_bot_2_back_pitch_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_back_roll_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_back_yaw_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_base_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_2_chassis:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_front_pitch_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_front_roll_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_front_yaw_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_laser_scan_frame:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_2_laser_scan_model_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_left_wheel:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_2_pointcloud_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_2_rgb_camera_link_frame:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_2_right_wheel:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
       Name: BoxBot2
       TF Prefix: ""
       Update Interval: 0
       Value: true
       Visual Enabled: true
-    - Class: rviz_default_plugins/Image
-      Enabled: true
-      Max Value: 1
-      Median window: 5
-      Min Value: 0
-      Name: Image2
-      Normalize Range: true
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_2/box_bot_2_camera/image_raw
-      Value: true
-    - Alpha: 1
-      Autocompute Intensity Bounds: true
-      Autocompute Value Bounds:
-        Max Value: 10
-        Min Value: -10
-        Value: true
-      Axis: Z
-      Channel Name: intensity
-      Class: rviz_default_plugins/PointCloud
-      Color: 78; 154; 6
-      Color Transformer: FlatColor
-      Decay Time: 0
-      Enabled: true
-      Invert Rainbow: false
-      Max Color: 255; 255; 255
-      Max Intensity: 100
-      Min Color: 0; 0; 0
-      Min Intensity: 100
-      Name: PointCloud2
-      Position Transformer: XYZ
-      Selectable: true
-      Size (Pixels): 3
-      Size (m): 0.019999999552965164
-      Style: Boxes
-      Topic:
-        Depth: 1
-        Durability Policy: Volatile
-        Filter size: 1
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_2/gazebo_ros_block_laser_controller/out
-      Use Fixed Frame: true
-      Use rainbow: true
-      Value: true
-    - Alpha: 1
-      Autocompute Intensity Bounds: true
-      Autocompute Value Bounds:
-        Max Value: 0.10916869342327118
-        Min Value: 0.10910624265670776
-        Value: true
-      Axis: Z
-      Channel Name: intensity
-      Class: rviz_default_plugins/LaserScan
-      Color: 78; 154; 6
-      Color Transformer: FlatColor
-      Decay Time: 0
-      Enabled: true
-      Invert Rainbow: false
-      Max Color: 255; 255; 255
-      Max Intensity: -999999
-      Min Color: 0; 0; 0
-      Min Intensity: 999999
-      Name: LaserScan2
-      Position Transformer: XYZ
-      Selectable: true
-      Size (Pixels): 3
-      Size (m): 0.009999999776482582
-      Style: Flat Squares
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_2/laser_scan
-      Use Fixed Frame: true
-      Use rainbow: true
-      Value: true
-    - Alpha: 1
-      Class: rviz_default_plugins/RobotModel
-      Collision Enabled: false
-      Description File: ""
-      Description Source: Topic
-      Description Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /box_bot_3_robot_description
-      Enabled: true
-      Links:
-        All Links Enabled: true
-        Expand Joint Details: false
-        Expand Link Details: false
-        Expand Tree: false
-        Link Tree Style: Links in Alphabetic Order
-        box_bot_3_back_pitch_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_back_roll_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_back_yaw_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_base_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_3_chassis:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_front_pitch_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_front_roll_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_front_yaw_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_laser_scan_frame:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_3_laser_scan_model_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_left_wheel:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        box_bot_3_pointcloud_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_3_rgb_camera_link_frame:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-        box_bot_3_right_wheel:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-      Name: BoxBot3
-      TF Prefix: ""
-      Update Interval: 0
-      Value: true
-      Visual Enabled: true
-    - Alpha: 1
-      Autocompute Intensity Bounds: true
-      Autocompute Value Bounds:
-        Max Value: 0.10916869342327118
-        Min Value: 0.10910624265670776
-        Value: true
-      Axis: Z
-      Channel Name: intensity
-      Class: rviz_default_plugins/LaserScan
-      Color: 164; 0; 0
-      Color Transformer: FlatColor
-      Decay Time: 0
-      Enabled: true
-      Invert Rainbow: false
-      Max Color: 255; 255; 255
-      Max Intensity: -999999
-      Min Color: 0; 0; 0
-      Min Intensity: 999999
-      Name: LaserScan3
-      Position Transformer: XYZ
-      Selectable: true
-      Size (Pixels): 3
-      Size (m): 0.009999999776482582
-      Style: Flat Squares
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_3/laser_scan
-      Use Fixed Frame: true
-      Use rainbow: true
-      Value: true
-    - Alpha: 1
-      Autocompute Intensity Bounds: true
-      Autocompute Value Bounds:
-        Max Value: 10
-        Min Value: -10
-        Value: true
-      Axis: Z
-      Channel Name: intensity
-      Class: rviz_default_plugins/PointCloud
-      Color: 239; 41; 41
-      Color Transformer: FlatColor
-      Decay Time: 0
-      Enabled: true
-      Invert Rainbow: false
-      Max Color: 255; 255; 255
-      Max Intensity: 100
-      Min Color: 0; 0; 0
-      Min Intensity: 100
-      Name: PointCloud3
-      Position Transformer: XYZ
-      Selectable: true
-      Size (Pixels): 3
-      Size (m): 0.019999999552965164
-      Style: Boxes
-      Topic:
-        Depth: 1
-        Durability Policy: Volatile
-        Filter size: 1
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_3/gazebo_ros_block_laser_controller/out
-      Use Fixed Frame: true
-      Use rainbow: true
-      Value: true
-    - Class: rviz_default_plugins/Image
-      Enabled: true
-      Max Value: 1
-      Median window: 5
-      Min Value: 0
-      Name: Image2
-      Normalize Range: true
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Best Effort
-        Value: /box_bot_3/box_bot_3_camera/image_raw
-      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
@@ -622,7 +285,7 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/XYOrbit
-      Distance: 5.036998271942139
+      Distance: 4.630852222442627
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
@@ -637,10 +300,10 @@ Visualization Manager:
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.22039595246315002
+      Pitch: 0.2053959220647812
       Target Frame: world
       Value: XYOrbit (rviz_default_plugins)
-      Yaw: 4.037271499633789
+      Yaw: 4.0572686195373535
     Saved: ~
 Window Geometry:
   Displays:
@@ -650,9 +313,7 @@ Window Geometry:
   Hide Right Dock: true
   Image:
     collapsed: false
-  Image2:
-    collapsed: false
-  QMainWindow State: 000000ff00000000fd00000004000000000000016d0000039efc020000000dfb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d000000ff000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000000a0049006d0061006700650100000142000000d00000002800fffffffb0000000a0049006d0061006700650100000310000000cb0000000000000000fb0000000a0049006d00610067006501000001f9000001e20000000000000000fb0000000c0049006d00610067006500320100000218000000f30000002800fffffffb0000000c0049006d00610067006500320100000311000000ca0000002800ffffff000000010000010f0000039efc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d0000039e000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004420000003efc0100000002fb0000000800540069006d00650100000000000004420000000000000000fb0000000800540069006d00650100000000000004500000000000000000000005c50000039e00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  QMainWindow State: 000000ff00000000fd0000000400000000000002390000039efc020000000dfb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c006100790073010000003d000001fa000000c900fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000000a0049006d006100670065010000023d0000019e0000002800fffffffb0000000a0049006d0061006700650100000310000000cb0000000000000000fb0000000a0049006d00610067006501000001f9000001e20000000000000000fb0000000c0049006d00610067006500320000000218000000f30000000000000000fb0000000c0049006d006100670065003200000002c5000001160000000000000000000000010000010f0000039efc0200000003fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003d0000039e000000a400fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000004420000003efc0100000002fb0000000800540069006d00650100000000000004420000000000000000fb0000000800540069006d00650100000000000004500000000000000000000004f90000039e00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
   Selection:
     collapsed: false
   Tool Properties:

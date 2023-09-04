@@ -86,12 +86,12 @@
             <sphere radius="${radius}"/>
           </geometry>
         </collision>
-        <visual name="${robot_name}_${caster_wheel_name}_visual">
+        <!-- <visual name="${robot_name}_${caster_wheel_name}_visual">
           <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
           <geometry>
             <sphere radius="${radius}"/>
           </geometry>
-        </visual>
+        </visual> -->
       </link>
 
       <joint name="${robot_name}_${caster_wheel_name}_pitch_joint" type="continuous">

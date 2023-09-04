@@ -15,12 +15,12 @@
               <cylinder length="${l}" radius="${r + incr}"/>
             </geometry>
           </collision>
-          <visual name="${robot_name}_${name_wheel_link}_visual">
+          <!-- <visual name="${robot_name}_${name_wheel_link}_visual">
             <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
             <geometry>
               <cylinder length="${l}" radius="${r + incr}"/>
             </geometry>
-          </visual>
+          </visual> -->
       </link>
 
       <gazebo reference="${robot_name}_${name_wheel_link}">
