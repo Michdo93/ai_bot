@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
 
-    <include file="$(find-pkg-share ai_bot_gazebo)/launch/start_world_rmf_gzweb.launch.py"/>
+    <include file="$(find-pkg-share ai_bot_gazebo)/launch/start_world.launch.py">
+        <arg name="world" value="$(find-pkg-share ai_bot_gazebo)/worlds/room.world"/>
+        <arg name="gzweb" value="False"/>
+    </include>
 
     <include file="$(find-pkg-share ai_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_1"/>
