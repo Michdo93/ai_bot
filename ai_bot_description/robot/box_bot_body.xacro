@@ -9,7 +9,7 @@
       <link name="${robot_name}_chassis">
         <visual>
           <geometry>
-              <mesh filename="package://ai_bot_description/meshes/mo.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
+              <mesh filename="package://ai_bot_description/meshes/mo_sd.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
           </geometry>
         </visual>
 

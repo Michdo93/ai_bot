@@ -25,7 +25,7 @@
             </image>
             <clip>
               <near>0.01</near>
-              <far>6.0</far>
+              <far>20.0</far>
             </clip>
           </camera>
           <plugin name="${camera_name}_controller" filename="libgazebo_ros_camera.so">
