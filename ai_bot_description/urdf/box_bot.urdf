@@ -550,6 +550,11 @@
             <min>0.1</min>
             <max>5.0</max>
           </range>
+            <noise>
+                <type>gaussian</type>
+                <mean>0.0</mean>
+                <stddev>0.01</stddev>
+            </noise>
         </ray>
         <always_on>true</always_on>
         <visualize>true</visualize>

@@ -20,19 +20,12 @@ def generate_launch_description():
     description_package_name = "ai_bot_description"
     install_dir = get_package_prefix(description_package_name)
 
-    
-
     gazebo_models_path = os.path.join(pkg_ai_bot_gazebo, 'models')
 
     # Plugins
     gazebo_plugins_name = "gazebo_plugins"
     gazebo_plugins_name_path_install_dir = get_package_prefix(
         gazebo_plugins_name)
-
-    gazebo_plugins_name = "gazebo_plugins"
-    gazebo_plugins_name_path_install_dir = get_package_prefix(
-        gazebo_plugins_name)
-
 
     if 'GAZEBO_MODEL_PATH' in os.environ:
         os.environ['GAZEBO_MODEL_PATH'] = os.environ['GAZEBO_MODEL_PATH'] + ':' + install_dir + \
@@ -56,14 +49,13 @@ def generate_launch_description():
     gzserver = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
             os.path.join(pkg_gazebo_ros, 'launch', 'gzserver.launch.py'),
-        ),
-        condition=IfCondition(gzweb_arg)  # Directly pass the condition
+        )
     )
-    gazebo = IncludeLaunchDescription(
+    gzclient = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            os.path.join(pkg_gazebo_ros, 'launch', 'gazebo.launch.py'),
+            os.path.join(pkg_gazebo_ros, 'launch', 'gzclient.launch.py'),
         ),
-        condition=UnlessCondition(gzweb_arg)  # Directly pass the condition
+        condition=UnlessCondition(gzweb_arg)
     )
 
     return LaunchDescription([
@@ -78,9 +70,9 @@ def generate_launch_description():
         ),
         DeclareLaunchArgument(
             'gzweb',
-            default_value='true',  # Set your default value here
+            default_value='false',  # Set your default value here
             description='Launch Gazebo with gzweb'
         ),
         gzserver,
-        gazebo
+        gzclient
     ])

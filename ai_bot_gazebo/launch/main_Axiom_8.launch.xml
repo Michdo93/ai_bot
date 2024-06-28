@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+    <arg name="gzweb" default="false"/>
+
+    <include file="$(find-pkg-share ai_bot_gazebo)/launch/start_world.launch.py">
+        <arg name="world" value="$(find-pkg-share ai_bot_gazebo)/worlds/Axiom_8.world"/>
+        <arg name="gzweb" value="$(var gzweb)"/>
+    </include>
+
+    <include file="$(find-pkg-share ai_bot_gazebo)/launch/spawn.launch.xml">
+            <arg name="box_bot_name" value="box_bot_1"/>
+            <arg name="robot_file" value="box_bot.xacro"/>
+            <arg name="x_spawn" value="25.0"/>
+            <arg name="y_spawn" value="5.4"/>
+            <arg name="z_spawn" value="0.19"/>
+            <arg name="roll_spawn" value="0.0"/>
+            <arg name="pitch_spawn" value="0.0"/>
+            <arg name="yaw_spawn" value="3.14159265359"/>
+    </include>
+
+</launch>

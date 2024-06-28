@@ -14,6 +14,7 @@ def launch_setup(context, *args, **kwargs):
     roll_spawn = LaunchConfiguration('roll_spawn').perform(context)
     pitch_spawn = LaunchConfiguration('pitch_spawn').perform(context)
     yaw_spawn = LaunchConfiguration('yaw_spawn').perform(context)
+    timeout_spawn = LaunchConfiguration('timeout_spawn').perform(context)
 
     # Position and orientation
     # [X, Y, Z]
@@ -36,7 +37,8 @@ def launch_setup(context, *args, **kwargs):
                                                      ), '-z', str(position[2]),
                    '-R', str(orientation[0]), '-P', str(orientation[1]
                                                         ), '-Y', str(orientation[2]),
-                   '-topic', robot_description_topic_name
+                   '-topic', robot_description_topic_name, 
+                   '-spawn_service_timeout', str(timeout_spawn)
                    ],
         remappings=[("/robot_state_publisher", robot_state_publisher_name)
                     ]
@@ -55,7 +57,7 @@ def generate_launch_description():
     roll_spawn_arg = DeclareLaunchArgument('roll_spawn', default_value='0.0')
     pitch_spawn_arg = DeclareLaunchArgument('pitch_spawn', default_value='0.0')
     yaw_spawn_arg = DeclareLaunchArgument('yaw_spawn', default_value='0.0')
-
+    timeout_spawn_arg = DeclareLaunchArgument('timeout_spawn', default_value='180.0')
 
     return LaunchDescription([
         box_bot_name_arg,
@@ -65,5 +67,6 @@ def generate_launch_description():
         roll_spawn_arg,
         pitch_spawn_arg,
         yaw_spawn_arg,
+        timeout_spawn_arg,
         OpaqueFunction(function = launch_setup)
         ])

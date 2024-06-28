@@ -80,7 +80,7 @@
     </link>
 
     <joint name="${robot_name}_laser_scan_frame_joint" type="fixed">
-        <origin xyz="0 0 0.03" rpy="0 0 ${sensor_YAW}" />
+        <origin xyz="0 0 0.1" rpy="0 0 ${sensor_YAW}" />
         <parent link="${robot_name}_laser_scan_model_link" />
         <child link="${robot_name}_laser_scan_frame" />
     </joint>
@@ -91,7 +91,7 @@
           <ray>
             <scan>
               <horizontal>
-                <samples>200</samples>
+                <samples>100</samples>
                 <resolution>1.0</resolution>
                 <min_angle>-3.14</min_angle>
                 <max_angle>3.14</max_angle>
@@ -101,10 +101,15 @@
               <min>0.1</min>
               <max>5.0</max>
             </range>
+            <noise>
+                <type>gaussian</type>
+                <mean>0.0</mean>
+                <stddev>0.01</stddev>
+            </noise>
           </ray>
           <always_on>true</always_on>
-          <visualize>false</visualize>
-          <update_rate>100.0</update_rate>
+          <visualize>False</visualize>
+          <update_rate>50.0</update_rate>
           <plugin name="laser" filename="libgazebo_ros_ray_sensor.so">
             <ros>
               <namespace>${robot_name}</namespace>
